@@ -35,6 +35,7 @@ Stock, cost-per-print and sales tracker for 3D printing makers. I print and sell
 ### Luiz Laporta, tailoring brand (2026)
 
 Live on the [App Store](https://apps.apple.com/us/app/luiz-laporta/id6812013076) and [Google Play](https://play.google.com/store/apps/details?id=br.com.luizlaporta).
+
 Customer app and admin portal for a tailoring brand, built by a small team. My part:
 
 - Features and fixes delivered through pull requests with code review
