@@ -19,8 +19,6 @@ Before programming I worked in customer service, hospitality, sales and art, in 
 
 **Open to junior Flutter roles** (on-site in Porto, hybrid or remote).
 
-Portfolio site: [fmourao.com.br](https://www.fmourao.com.br)
-
 ## Featured project
 
 ### [FilamentOS](https://github.com/felipepcmourao/filament_os)
@@ -36,8 +34,7 @@ Stock, cost-per-print and sales tracker for 3D printing makers. I print and sell
 
 ### Luiz Laporta, tailoring brand (2026)
 
-Live on the App Store and Google Play.
-
+Live on the [App Store](https://apps.apple.com/us/app/luiz-laporta/id6812013076) and [Google Play](https://play.google.com/store/apps/details?id=br.com.luizlaporta).
 Customer app and admin portal for a tailoring brand, built by a small team. My part:
 
 - Features and fixes delivered through pull requests with code review
@@ -62,4 +59,5 @@ The repositories are private; I'm happy to walk through the work in an interview
 
 [![Email](https://img.shields.io/badge/Email-felipepcmourao%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:felipepcmourao@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-felipepcmourao-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipepcmourao/)
+[![Website](https://img.shields.io/badge/Website-fmourao.com.br-02569B?style=flat-square&logo=googlechrome&logoColor=white)](https://www.fmourao.com.br)
 ![Languages](https://img.shields.io/badge/Languages-Portuguese_(native)_·_English_(fluent)-555?style=flat-square)
