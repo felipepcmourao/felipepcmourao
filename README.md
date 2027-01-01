@@ -19,6 +19,8 @@ Before programming I worked in customer service, hospitality, sales and art, in 
 
 **Open to junior Flutter roles** (on-site in Porto, hybrid or remote).
 
+Portfolio site: [fmourao.com.br](https://www.fmourao.com.br)
+
 ## Featured project
 
 ### [FilamentOS](https://github.com/felipepcmourao/filament_os)
@@ -33,6 +35,8 @@ Stock, cost-per-print and sales tracker for 3D printing makers. I print and sell
 ## Client work
 
 ### Luiz Laporta, tailoring brand (2026)
+
+Live on the App Store and Google Play.
 
 Customer app and admin portal for a tailoring brand, built by a small team. My part:
 
